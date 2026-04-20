@@ -1,0 +1,13 @@
+# Samsung Blindman Build aliases
+# Installed by scripts/configure_aliases.sh
+
+alias talk-on='am start android.settings.ACCESSIBILITY_SETTINGS >/dev/null 2>&1; termux-tts-speak "Opening Android accessibility settings."'
+alias talk-test='termux-tts-speak "Audio test successful. Accessibility voice channel online."'
+alias whereami='status=$(termux-battery-status); b=$(echo "$status" | jq -r ".percentage // 0"); t=$(echo "$status" | jq -r ".temperature // 0"); termux-tts-speak "Battery ${b} percent. Temperature ${t} degrees Celsius."; echo "Battery: ${b}% | Temperature: ${t}°C"'
+alias gh-push='__PROJECT_ROOT__/scripts/gh_push.sh'
+alias checkpoint='__PROJECT_ROOT__/scripts/checkpoint.sh manual'
+alias panic-stop='pkill -9 ollama >/dev/null 2>&1; termux-tts-speak "Emergency stop complete. Local Ollama models terminated."'
+alias health-check='__PROJECT_ROOT__/scripts/system_health_check.sh'
+alias shizuku-keeper='__PROJECT_ROOT__/scripts/shizuku_keeper_watchdog.sh'
+alias shizuku-reconnect='__PROJECT_ROOT__/scripts/shizuku_adb_tcpip_5555.sh connect'
+alias shizuku-start='__PROJECT_ROOT__/scripts/shizuku_adb_tcpip_5555.sh start-shizuku'

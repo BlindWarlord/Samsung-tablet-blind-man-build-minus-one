@@ -1,0 +1,16 @@
+# Commit title (required, <= 72 chars)
+
+# Why:
+# -
+
+# What changed:
+# -
+
+# Safety checks performed:
+# - [ ] scripts/install_verify.sh
+# - [ ] tests/test_tts.sh
+# - [ ] tests/test_commands.sh
+# - [ ] tests/test_shizuku.sh
+
+# Rollback checkpoint tag (if any):
+# -
